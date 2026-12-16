@@ -45,7 +45,7 @@ LIA features conversational intelligence, symbolic reasoning, programming capabi
 
 Through my **Cofriend** desktop application, you can interact with LIA directly and explore what NTOC and PI can achieve in practice.
 
-**[Try LIA and Cofriend](INSERT_LIA_REPOSITORY_URL)**
+**[Try LIA and Cofriend](https://github.com/Expstudiooficial/Lia2.0)**
 
 LIA is my implementation of NTOC and PI, but these architectures are not exclusive to LIA. I encourage other developers to explore these concepts, experiment with them and create their own implementations.
 
